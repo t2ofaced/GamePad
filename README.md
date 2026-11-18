@@ -108,6 +108,9 @@ For the case i went with two transparent acrylic panels, one on top and one on b
 
 ## Bill of Materials
 
+<img width="1837" height="506" alt="Screenshot 2026-11-07 141502" src="https://github.com/user-attachments/assets/2fbf9922-bec7-49c6-97bb-bfc110d3d991" />
+
+
 | Part Name | Quantity | Link | Info | Price (USD) |
 |-----------|:--------:|------|------|------------:|
 | JLCPCB PCB Manufacturing & Shipping | 5 | [Link](https://jlcpcb.com/) | PCB | $17.75 |
