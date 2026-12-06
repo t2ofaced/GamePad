@@ -139,4 +139,8 @@ For the case i went with two transparent acrylic panels, one on top and one on b
 | 10K 0805 Resistor | 2 | [Link](https://robu.in/product/rc0805jr-0710kl-yageo-res-thick-film-0805-10k-ohm-5-0-125w1-8w-%C2%B1100ppm-c-pad-smd-t-r/) | Resistor | $0.1 |
 | 120K 0805 Resistor | 1 | [Link](https://robu.in/product/rc0805fr-07120kl-yageo-res-thick-film-0805-120k-ohm-1-0-125w1-8w-%C2%B1100ppm-c-pad-smd-t-r/) | Resistor | $0.1 |
 | 300K 0805 Resistor | 1 | [Link](https://robu.in/product/rc0805fr-07300kl-yageo-res-thick-film-0805-300k-ohm-1-0-125w1-8w-%25c2%25b1100ppm-c-pad-smd-t-r/) | Resistor | $0.1 |
-| **TOTAL** | | | |  $64.21 |
+| M3 5mm hex spacer | 4 | [Link](https://probots.co.in/m3-5mm-male-female-nylon-hex-spacer-black.html/) | Hex spacer| $0.3 |
+| M3 8mm hex spacer | 4 | [Link](https://probots.co.in/m3x8mm-spacer-standoff-hexagonal-8mm-male-female.html/) | Hex spacer| $0.4 |
+| M3 5mm | 8 | [Link](https://robu.in/product/easymech-ss-304-pan-philips-head-m3-x-5-mm-bolt-25-pcs/) | M3 5mm Boult| $1.1 |
+| Acrylic Panal| 2 | Offline | Acrylic Panal| $3.5 |
+| **TOTAL** | | | |  $69.71 |
