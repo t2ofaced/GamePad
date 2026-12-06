@@ -81,6 +81,8 @@ The Case/CAD is designed in Onshape
 
 For the case i went with two transparent acrylic panels, one on top and one on bottom the PCB sits between them, held by hex spacers i also made button extenders which can be 3D printed.
 
+top and bottom acrylic panels are 2.54 mm in thickness, to assemble pcb and panels first fix top panel on the pcb with the help of M3 5mm hex and then fix bottom acrylic panel with the help of M3 8mm hex
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/29a02c67-3e22-42bb-9a4a-1e6884fd5915" width="700" alt="Top plate"><br>
   <em>Figure 9: Top plate</em>
