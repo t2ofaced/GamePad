@@ -132,7 +132,7 @@ For the case i went with two transparent acrylic panels, one on top and one on b
 | 100nF 0805 SMD Capacitor | 14 | [Link](https://robu.in/product/100nf-0805-surface-mount-multilayer-ceramic-capacitor-pack-of-40/) | 100nF Capacitor | $0.13 |
 | 10uF 0805 SMD Capacitor | 6 | [Link](https://robu.in/product/10uf-10000nf-25-v-capacitor-0805-smd-package-pack-of-10/) | 10uF Capacitor | $0.20 |
 | 100 Ohm 0805 Resistor | 1 | [Link](https://robu.in/product/100-ohm-1-4w-0805-surface-mount-chip-resistor-10-pcs/) | Resistor | $0.11 |
-| 470 Ohm 0805 Resistor | 5 | [Link](https://robu.in/product/rc0805jr-07470kl-yageo-smd-chip-resistor-470-kohm-%C2%B1-5-125-mw-0805-2012-metric-thick-film-general-purpose/) | Resistor | $0.1 |
+| 470 Ohm 0805 Resistor | 5 | [Link](https://robu.in/product/rc1206fr-07470rl-yageo-smd-chip-resistor-470-ohm-%C2%B1-1-250-mw-1206-3216-metric-thick-film-general-purpose/)
 | 1K 0805 Resistor | 4 | [Link](https://robu.in/product/1k-ohm-1-4w-0805-surface-mount-chip-resistor-pack-of-10/) | Resistor | $0.1 |
 | 1.2K 0805 Resistor | 1 | [Link](https://robu.in/product/rc0805fr-071k2l-yageo-smd-chip-resistor-1-2-kohm-%C2%B1-1-125-mw-0805-2012-metric-thick-film-general-purpose/) | Resistor | $0.1 |
 | 5.1K 0805 Resistor | 2 | [Link](https://robu.in/product/ac0805fr-075k1l-yageo-res-thick-film-0805-5-1k-ohm-1-0-125w1-8w-%C2%B1100ppm-c-pad-smd-t-r-automotive-aec-q200/) | Resistor | $0.1 |
