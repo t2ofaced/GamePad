@@ -144,5 +144,6 @@ top and bottom acrylic panels are 2.54 mm in thickness, to assemble pcb and pane
 | M3 5mm hex spacer | 4 | [Link](https://probots.co.in/m3-5mm-male-female-nylon-hex-spacer-black.html/) | Hex spacer| $0.3 |
 | M3 8mm hex spacer | 4 | [Link](https://probots.co.in/m3x8mm-spacer-standoff-hexagonal-8mm-male-female.html/) | Hex spacer| $0.4 |
 | M3 5mm | 8 | [Link](https://robu.in/product/easymech-ss-304-pan-philips-head-m3-x-5-mm-bolt-25-pcs/) | M3 5mm Boult| $1.1 |
-| Acrylic Panal| 2 | Offline | Acrylic Panal| $3.5 |
+| Acrylic Panal| 2 | Offline (thickness 2.54mm) | Acrylic Panal| $3.5 |
+|Button Extender| 7 | [Link](https://github.com/t2ofaced/GamePad/blob/main/CAD%20Model/Button-Cap.step/) | Button Extender| $0 |
 | **TOTAL** | | | |  $69.71 |
